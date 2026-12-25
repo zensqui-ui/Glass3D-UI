@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unwritten Itinerary — Futuristic 3D Travel Discovery &amp; Verified Local Insiders</title>
+  <meta name="description" content="Plan your next India or Nepal escape with futuristic 3D discovery, zero-gap 3D Atlas + Throw of Fate, structured Unwritten AI itineraries, and verified Local Insiders." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=26.2.0" />
+  <!-- Three.js r128 for Ultra-Realistic NFT 3D Hero & Zero-Gap 3D India + Nepal Atlas -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- Razorpay Checkout SDK for Pro / Premium / Elite Subscriptions -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+  <!-- Mobile & Tablet Desktop-Only Gate (Displays automatically on phones & tablets <= 1024px) -->
+  <div class="mobile-gate-overlay" id="mobile-gate-overlay" role="dialog" aria-label="Desktop Experience Notice">
+    <div class="mobile-gate-card">
+      <div style="width:64px;height:64px;">
+        <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="mgBody" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#1E2436"/><stop offset="100%" stop-color="#05070C"/>
+            </linearGradient>
+            <linearGradient id="mgRim" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FF2E93"/><stop offset="50%" stop-color="#A855F7"/><stop offset="100%" stop-color="#38BDF8"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#mgBody)" stroke="url(#mgRim)" stroke-width="2.6"/>
+          <path d="M16 19V34C16 40.2 20.2 44.5 26 44.5C31.8 44.5 36 40.2 36 34V19" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round"/>
+          <path d="M46 19V44.5" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round"/>
+          <circle cx="46" cy="19" r="2.6" fill="#FF2E93"/>
+        </svg>
+      </div>
+      <span class="mobile-gate-badge">Desktop Web Experience</span>
+      <h2 style="margin:0;font-size:23px;letter-spacing:-0.03em;line-height:1.2;">This website is not intended for viewing on mobile or tablet</h2>
+      <p style="margin:0;font-size:13.5px;color:#cbd5e1;line-height:1.6;">Unwritten Itinerary's 3D web experience is built for desktop &amp; laptop screens. For phones and tablets, use our dedicated mobile app!</p>
+      <div class="store-badges-row">
+        <a href="#app-store" class="store-badge-btn" onclick="event.preventDefault();">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.96 1.08.08 2.16-.53 2.83-1.34z"/></svg>
+          <span><small>Find us on the</small>App Store (iOS)</span>
+        </a>
+        <a href="#play-store" class="store-badge-btn" onclick="event.preventDefault();">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.89l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.493-2.494zM5.865 2.661l10.937 6.333-2.302 2.302-8.635-8.635z"/></svg>
+          <span><small>Find us on</small>Google Play (Android)</span>
+        </a>
+      </div>
+      <small style="font-size:11px;color:#94a3b8;margin-top:4px;">Unwritten Itinerary · Mobile App Coming Soon</small>
+    </div>
+  </div>
+
+  <!-- Prominent First-Visit "Choose Your Mode" (Light / Dark) Selector -->
+  <div class="mode-chooser-scrim hidden" id="mode-chooser-modal" role="dialog" aria-label="Choose your display mode">
+    <div class="mode-chooser-card">
+      <div>
+        <span class="eyebrow">Welcome to Unwritten Itinerary</span>
+        <h2 style="margin:6px 0 6px;font-size:26px;letter-spacing:-0.03em;">Choose Your Mode</h2>
+        <p style="margin:0;font-size:13.5px;color:var(--text-soft);line-height:1.5;">Pick how you want to explore India &amp; Nepal. You can switch between Light and Dark Mode anytime from the top bar.</p>
+      </div>
+      <div class="mode-chooser-grid">
+        <button type="button" class="mode-option-btn is-light" id="btn-choose-light">
+          <span class="mode-option-icon">☀</span>
+          <strong>Light Mode</strong>
+          <small>Bright, crisp daytime view with soft glass cards</small>
+        </button>
+        <button type="button" class="mode-option-btn is-dark" id="btn-choose-dark">
+          <span class="mode-option-icon">☾</span>
+          <strong>Dark Mode</strong>
+          <small>Sleek night view with glowing headlamps &amp; headlights</small>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Viewport Three.js NFT-Style Futuristic 3D Canvas (Discover Landing Page) -->
+  <canvas id="hero3d-canvas" aria-hidden="true"></canvas>
+
+  <!-- Full-Viewport 5-Biome Intricate Animated Canvas (About Us Page) -->
+  <canvas id="biome-canvas" aria-hidden="true" style="display:none;"></canvas>
+  <div class="biome-hover-tip hidden" id="biome-hover-tip"></div>
+
+  <!-- Minimal Floating Top Bar — Pure Optical Liquid Glass (NO Frosted Overlay!) -->
+  <header class="topbar">
+    <div class="glass-pill">
+      <button type="button" class="brand-btn" id="brand-home-btn" title="Unwritten Itinerary — Return to Discover">
+        <span class="logo-flip" id="brand-logo-flip">
+          <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="uiBody3d" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1E2436"/>
+                <stop offset="50%" stop-color="#0E121D"/>
+                <stop offset="100%" stop-color="#05070C"/>
+              </linearGradient>
+              <linearGradient id="uiRimCyber" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FF2E93"/>
+                <stop offset="48%" stop-color="#A855F7"/>
+                <stop offset="100%" stop-color="#38BDF8"/>
+              </linearGradient>
+              <linearGradient id="uiMetal" x1="16" y1="14" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFFFFF"/>
+                <stop offset="45%" stop-color="#E2E8F0"/>
+                <stop offset="100%" stop-color="#7DD3FC"/>
+              </linearGradient>
+              <filter id="uiGlow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="2" stdDeviation="2.2" flood-color="#FF2E93" flood-opacity="0.65"/>
+              </filter>
+            </defs>
+            <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#uiBody3d)" stroke="url(#uiRimCyber)" stroke-width="2.6"/>
+            <path d="M12 10H52C55 10 56 12 56 15V19C44 14 20 14 8 19V15C8 12 9 10 12 10Z" fill="#FFFFFF" opacity="0.10"/>
+            <!-- 3D Extruded Cyberpunk "UI" Monogram -->
+            <g filter="url(#uiGlow)">
+              <path d="M16 19V34C16 40.2 20.2 44.5 26 44.5C31.8 44.5 36 40.2 36 34V19" stroke="url(#uiMetal)" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M46 19V44.5" stroke="url(#uiMetal)" stroke-width="5.6" stroke-linecap="round"/>
+              <circle cx="46" cy="19" r="2.6" fill="#FF2E93"/>
+            </g>
+          </svg>
+        </span>
+        <span>Unwritten Itinerary</span>
+      </button>
+      <div class="alt-readout hidden" id="alt-readout">
+        <span class="alt-dot"></span>
+        <span id="alt-text">Neithal (Ocean)</span>
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <button type="button" class="icon-pill-btn is-on hidden zw-mute-pill" id="btn-sound" title="Mute / Unmute 5-Biome Soundscape (About Us)">
+        <span class="sound-bars"><i></i><i></i><i></i></span>
+        <span id="sound-label">Sound On</span>
+      </button>
+      <button type="button" class="theme-slider-btn" id="btn-theme" title="Slide to switch Light / Dark Theme" aria-label="Toggle Light and Dark Theme">
+        <span class="ts-track">
+          <span class="ts-icon ts-sun">☀</span>
+          <span class="ts-icon ts-moon">☾</span>
+          <span class="ts-thumb" id="theme-slider-thumb"></span>
+        </span>
+      </button>
+      <button type="button" class="icon-pill-btn" id="btn-open-profile" title="Profile, Plans &amp; Settings">
+        <span id="top-avatar-label">Profile</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Right-Side Auto-Hide Pure Optical Liquid Glass Navigation Dock -->
+  <aside class="side-dock" id="side-dock" aria-label="Primary Navigation">
+    <!-- Bright Visible Vertical Altitude Orb Track along Right Edge (Active on About Us) -->
+    <div class="dock-edge-rail hidden" id="dock-edge-rail" aria-hidden="true">
+      <div class="dock-edge-fill" id="dock-edge-fill"></div>
+      <div class="dock-edge-orb" id="dock-edge-orb"></div>
+    </div>
+
+    <div class="dock-head">
+      <span class="dock-head-label">Navigation</span>
+      <button type="button" class="dock-pin-btn" id="btn-dock-pin" title="Pin / Unpin Sidebar">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 17v5M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"/></svg>
+      </button>
+    </div>
+
+    <nav class="dock-nav" id="dock-nav">
+      <div class="dock-active-pill" id="dock-active-pill"></div>
+      <button type="button" class="dock-item is-active" data-view="discover">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+        <span class="dock-text">Discover</span>
+      </button>
+      <button type="button" class="dock-item" data-view="atlas">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+        <span class="dock-text">Atlas</span>
+      </button>
+      <button type="button" class="dock-item" data-view="curated">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+        <span class="dock-text">Curated</span>
+      </button>
+      <button type="button" class="dock-item" data-view="locals">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span class="dock-text">Locals</span>
+        <span class="dock-badge" id="locals-count-badge">0</span>
+      </button>
+      <button type="button" class="dock-item" data-view="saved">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+        <span class="dock-text">Saved</span>
+        <span class="dock-badge" id="saved-count-badge">0</span>
+      </button>
+      <button type="button" class="dock-item" data-view="about">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
+        <span class="dock-text">About Us</span>
+      </button>
+    </nav>
+
+    <div class="dock-tools">
+      <button type="button" class="dock-item" id="dock-btn-profile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <span class="dock-text">Profile &amp; Plans</span>
+      </button>
+
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="app-main">
+
+    <!-- ======================================================================
+         VIEW 1: REFURBISHED DISCOVER LANDING PAGE (v9)
+         Order: Hero (Solo Hiker) -> Handpicked Windows (Bike Couple) -> Philosophy -> Planner (Family Car)
+         ====================================================================== -->
+    <section class="view is-active" id="view-discover">
+      <div class="discover-new-wrap">
+
+        <!-- 1. HERO STAGE (3D Solo Hiker with Backpack) -->
+        <div class="nft-hero-stage" id="stage-hiker">
+          <div class="nft-hero-copy">
+            <div class="nft-status-chip">
+              <span class="pulse-dot"></span>
+              <span class="mono">INDIA &amp; NEPAL · UNSCRIPTED TRAVEL COMPANION</span>
+            </div>
+            <h1 class="nft-title">Plan any trip in<br/>minutes.<br/><span>Travel unwritten.</span></h1>
+            <p class="nft-sub">New to planning trips? We make it simple. Pick your free dates, let Unwritten AI build a clear day-by-day plan for anywhere in India &amp; Nepal, and talk directly to real locals who know the best roads, food, and stays.</p>
+            <div class="nft-cta-row">
+              <button type="button" class="btn-primary" id="btn-hero-start-plan">Plan My Next Break ↓</button>
+              <button type="button" class="btn-secondary" data-go-view="atlas">Spin the Atlas <svg class="fate-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/></svg></button>
+              <button type="button" class="btn-secondary" data-go-view="locals">Meet Local Insiders</button>
+            </div>
+            <div class="nft-metrics-row">
+              <div class="nft-metric">
+                <strong>28 + 8 + NP</strong>
+                <span>Interactive Atlas</span>
+              </div>
+              <div class="nft-metric">
+                <strong>55+</strong>
+                <span>Regional Languages</span>
+              </div>
+              <div class="nft-metric">
+                <strong>Private In-App</strong>
+                <span>Local Calls &amp; Chat</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PAGE 2: HANDPICKED WINDOWS + OUR PHILOSOPHY (3D Model: Bike Couple!) -->
+        <div class="discover-page-two" id="stage-bike">
+        <div class="discover-block">
+          <div class="frosted-3d marquee-section">
+            <div class="marquee-head">
+              <div>
+                <span class="eyebrow">Best This Season</span>
+                <h3>Handpicked Windows to Go</h3>
+                <span>Auto-scrolling · Drag to browse · Click any route to build your plan</span>
+              </div>
+              <span id="marquee-month-label">Dec 2026 – Jan 2027</span>
+            </div>
+            <div class="marquee-viewport" id="marquee-viewport">
+              <div class="marquee-track" id="marquee-track"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. OUR PHILOSOPHY (ஐந்திணை — Five Living Landscapes Teaser) -->
+        <div class="discover-block" id="stage-philosophy">
+          <div class="frosted-3d story-teaser">
+            <div>
+              <span class="eyebrow">All 5 Terrains of India &amp; Nepal</span>
+              <h2 style="margin:6px 0 8px;font-size:26px;letter-spacing:-0.03em;">Oceans, Rivers, Deserts, Forests &amp; Mountains</h2>
+              <p style="margin:0;color:var(--text-soft);max-width:620px;line-height:1.6;">No matter which landscape calls you — beaches, river valleys, golden dunes, misty forests, or Himalayan peaks — we plan and arrange every adventure, stay, and local guide you need.</p>
+            </div>
+            <button type="button" class="btn-primary" data-go-view="about">Explore About Us ↑</button>
+          </div>
+        </div>
+
+        </div>
+
+        <!-- PAGE 3: BUILD YOUR NEXT ITINERARY ALONE (3D Model: Family/Friends Car!) -->
+        <div class="discover-block discover-page-three" id="planner-anchor">
+          <div class="planner-tilt-wrap">
+            <div class="frosted-3d planner-console" id="planner-console">
+              <div class="planner-head">
+                <div>
+                  <span class="eyebrow">Instant Trip Console</span>
+                  <h2>Build Your Next Itinerary</h2>
+                  <p>Choose a holiday break or custom dates, set your budget, and let Unwritten AI map out every morning, afternoon, and evening.</p>
+                </div>
+              </div>
+
+              <div class="holidays-row-wrap">
+                <div class="holidays-strip" id="holidays-strip"></div>
+              </div>
+
+              <div class="planner-controls">
+                <div class="field">
+                  <label>Start Date</label>
+                  <input type="hidden" id="plan-start" value="2026-12-25" />
+                  <button type="button" class="date-trigger-btn" id="btn-pick-start">
+                    <span id="lbl-plan-start">Dec 25, 2026</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  </button>
+                </div>
+                <div class="field">
+                  <label>End Date</label>
+                  <input type="hidden" id="plan-end" value="2026-12-28" />
+                  <button type="button" class="date-trigger-btn" id="btn-pick-end">
+                    <span id="lbl-plan-end">Dec 28, 2026</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  </button>
+                </div>
+                <div class="budget-box">
+                  <div class="budget-top">
+                    <span class="mono" style="font-size:11px;opacity:0.8;">BUDGET PER PERSON</span>
+                    <strong id="budget-value">₹18,000</strong>
+                    <span class="tier-pill" id="budget-tier">Smart Comfort</span>
+                  </div>
+                  <input type="range" id="plan-budget" min="3000" max="75000" step="1000" value="18000" />
+                </div>
+              </div>
+
+              <div class="planner-footer">
+                <div class="field" style="flex:1;min-width:220px;">
+                  <label for="plan-dest">Destination (Optional — leave blank to auto-suggest)</label>
+                  <input type="text" id="plan-dest" placeholder="e.g., Darjeeling, Hampi, Mustang (Nepal)..." />
+                </div>
+                <div style="display:flex;gap:10px;align-items:center;padding-top:18px;">
+                  <button type="button" class="btn-secondary" id="btn-jump-atlas">Throw of Fate <svg class="fate-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/></svg></button>
+                  <button type="button" class="btn-primary zw-hold-btn" id="btn-summit-ai"><span class="zw-hold-fill"></span><span class="zw-hold-label"><svg class="uw-ai-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.8"/><path d="M7 15.5V9.5C7 8.1 8.1 7 9.5 7C10.9 7 12 8.1 12 9.5V15.5M16.5 7.5V15.5M14.5 11.5H18.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>Hold · Write with Unwritten AI</span></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VIEW 2: VIEWPORT-LOCKED, ZERO-SCROLL, FULL-INDIA 3D ATLAS
+         ====================================================================== -->
+    <section class="view" id="view-atlas">
+      <div class="atlas-viewport-page">
+        <div class="atlas-compact-top">
+          <div><h1>Atlas</h1></div>
+          <div class="atlas-toolbar">
+            <div class="seg-control" id="atlas-seg">
+              <div class="seg-pill" id="atlas-seg-pill"></div>
+              <button type="button" class="seg-btn is-active" data-filter="all">All (+ Nepal)</button>
+              <button type="button" class="seg-btn" data-filter="national">National</button>
+              <button type="button" class="seg-btn" data-filter="regional">Regional</button>
+            </div>
+
+            <div class="zone-chips hidden" id="regional-zone-bar">
+              <button type="button" class="zone-btn" data-zone="S">South</button>
+              <button type="button" class="zone-btn" data-zone="N">North</button>
+              <button type="button" class="zone-btn" data-zone="E">East</button>
+              <button type="button" class="zone-btn" data-zone="W">West</button>
+            </div>
+
+            <button type="button" class="btn-secondary" id="btn-atlas-reset" style="padding:8px 14px;font-size:12.5px;">Reset View</button>
+            <button type="button" class="btn-primary fate-btn" id="btn-atlas-spin" style="padding:9px 18px;">Throw of Fate · Spin <svg class="fate-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/></svg></button>
+          </div>
+        </div>
+
+        <div class="atlas-grid">
+          <div class="atlas-stage-card" id="atlas-container">
+            <div id="atlas-canvas-host" style="position:absolute;inset:0;"></div>
+            <div class="atlas-hud-bottom">
+              <span class="hud-chip" id="atlas-coords-hud">Drag to Pan · Scroll to Zoom</span>
+              <button type="button" class="btn-primary fate-btn" id="btn-atlas-spin-hud">Throw of Fate <svg class="fate-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/></svg></button>
+            </div>
+          </div>
+
+          <div class="atlas-detail-card" id="atlas-detail-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;"><span class="state-tag" id="atlas-det-region">INDIA ATLAS</span><span class="you-are-here-pill hidden" id="atlas-here-pill">● You Are Here</span></div>
+            <h2 id="atlas-det-name">Tamil Nadu</h2>
+            <p id="atlas-det-tagline" style="margin:0;color:var(--text-soft);font-size:13.5px;line-height:1.45;">Kodaikanal, Ooty, Chettinad, Rameswaram &amp; Nilgiris</p>
+            <div class="entry-note hidden" id="atlas-det-entry"></div>
+
+            <div class="atlas-kv">
+              <div class="kv-box">
+                <small>Capital / Hub</small>
+                <strong id="atlas-det-capital">Chennai</strong>
+              </div>
+              <div class="kv-box">
+                <small>Coordinates</small>
+                <strong id="atlas-det-coord" class="mono">10.95°N, 78.55°E</strong>
+              </div>
+            </div>
+
+            <div>
+              <small class="mono" style="font-size:10px;color:var(--text-muted);text-transform:uppercase;display:block;margin-bottom:6px;">Traveler Notes &amp; Tips</small>
+              <ul class="tips-list" id="atlas-det-tips"></ul>
+            </div>
+
+            <div class="zw-fellow-wrap">
+              <button type="button" class="zw-fellow-toggle" id="btn-atlas-fellow">
+                <span class="zw-avatar-stack" id="atlas-fellow-avatars"><i>+</i></span>
+                <span id="atlas-fellow-label">Fellow travelers heading here (0)</span>
+                <span class="zw-chev">▾</span>
+              </button>
+              <div class="zw-fellow-list hidden" id="atlas-fellow-list"></div>
+            </div>
+
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:4px;">
+              <button type="button" class="btn-primary zw-hold-btn" id="btn-atlas-ai" style="flex:1;padding:11px 14px;"><span class="zw-hold-fill"></span><span class="zw-hold-label"><svg class="uw-ai-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.8"/><path d="M7 15.5V9.5C7 8.1 8.1 7 9.5 7C10.9 7 12 8.1 12 9.5V15.5M16.5 7.5V15.5M14.5 11.5H18.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>Hold · Write with Unwritten AI</span></button>
+              <button type="button" class="btn-secondary" id="btn-atlas-save" style="padding:11px 14px;">Save</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VIEW 3: CURATED ROUTES
+         ====================================================================== -->
+    <section class="view" id="view-curated">
+      <div class="view-page">
+        <div class="page-header">
+          <div>
+            <span class="eyebrow">Ready-to-Book Travel Packages</span>
+            <h1>Curated Packages</h1>
+            <p>Handpicked, end-to-end travel packages across India &amp; Nepal — complete with stays, routes, and local support.</p>
+          </div>
+        </div>
+
+        <!-- Compact "Build a Short Trip" Widget for 1-2 Day Close-By Getaways -->
+        <div class="frosted-3d short-trip-bar">
+          <div>
+            <span class="eyebrow">Quick 1–2 Day Getaway</span>
+            <h3 style="margin:4px 0 4px;font-size:18px;letter-spacing:-0.02em;">Build a Short Trip Near You</h3>
+            <p style="margin:0;font-size:13px;color:var(--text-soft);" id="short-trip-desc">Have just 1 or 2 days off? Generate an instant close-by roadtrip or weekend plan inside your home state.</p>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <input type="text" id="short-trip-city" placeholder="Your city or state (auto-detected)..." style="padding:10px 14px;border-radius:999px;border:1px solid var(--border-strong);background:var(--surface);font-size:13px;min-width:210px;" />
+            <button type="button" class="btn-primary" id="btn-build-short-trip" style="padding:10px 18px;font-size:13px;">Build Short Trip →</button>
+          </div>
+        </div>
+
+        <div class="cards-grid" id="curated-grid"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VIEW 4: VERIFIED LOCAL INSIDERS
+         ====================================================================== -->
+    <section class="view" id="view-locals">
+      <div class="view-page">
+        <div class="page-header">
+          <div>
+            <span class="eyebrow">Verified Locals Across India &amp; Nepal</span>
+            <h1>Talk to a Real Local</h1>
+            <p>Speak directly with people who actually live at your destination. All voice calls and chats happen privately inside the app — phone numbers stay 100% hidden.</p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button type="button" class="btn-secondary hidden" id="btn-clear-locals">Clear Directory</button>
+            <button type="button" class="btn-primary" id="btn-register-local">+ Become a Local Insider</button>
+          </div>
+        </div>
+
+        <div class="earn-banner">
+          <div>
+            <span class="eyebrow">Work From Your Hometown · Real Earning Opportunity</span>
+            <h3 style="margin:4px 0 4px;font-size:18px;letter-spacing:-0.02em;">Earn Money by Guiding Travelers on Phone Calls</h3>
+            <p style="margin:0;font-size:13px;color:var(--text-soft);max-width:660px;line-height:1.5;">Know your city's best food, stays, and routes? Register as a verified Local Insider and <strong>keep 80% of every call's earnings</strong> (we only take a 20% platform commission). Turn your local knowledge into flexible income.</p>
+          </div>
+          <button type="button" class="btn-primary" id="btn-earn-register" style="padding:10px 18px;font-size:13px;">Start Earning (80% Share) →</button>
+        </div>
+
+        <div id="locals-content"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VIEW 5: ABOUT US — REVERSE-SCROLL 5-BIOME ASCENT + ACOUSTIC SOUNDSCAPE
+         Strictly locked biome plateaus: Ocean -> Neithal -> Fade -> River -> Marutham -> ... -> Kurinji
+         ====================================================================== -->
+    <section class="view" id="view-about">
+      <div class="about-scroll-wrap">
+        <!-- 05: HIGH MOUNTAINS & SUMMITS (TOP) -->
+        <article class="biome-chapter align-center" id="sec-kurinji">
+          <div class="frosted-3d-biome biome-card" data-reveal-card>
+            <div class="biome-meta">
+              <span>Landscape 05 / 05</span>
+              <span>High Mountains &amp; Summits</span>
+            </div>
+            <h2>Mountains &amp; Alpine Peaks <em>(High-Altitude Adventures)</em></h2>
+            <p>Whatever the terrain — ocean, rivers, desert, forest, or snow peaks — Unwritten Itinerary prepares everything you need. From Himalayan treks, alpine skiing, and summit permits to cozy mountain stays and local guides across India &amp; Nepal, we handle the details so you just enjoy the climb.</p>
+            <div class="biome-actions">
+              <button type="button" class="btn-primary" data-go-view="discover">Plan Your Trip Now</button>
+              <button type="button" class="btn-secondary" data-go-view="curated">Browse Packages</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="biome-breather" aria-hidden="true"></div>
+
+        <!-- 04: FORESTS & WATERFALLS -->
+        <article class="biome-chapter align-left" id="sec-mullai">
+          <div class="frosted-3d-biome biome-card" data-reveal-card>
+            <div class="biome-meta">
+              <span>Landscape 04 / 05</span>
+              <span>Forests &amp; Waterfalls</span>
+            </div>
+            <h2>Forests &amp; Waterfalls <em>(Trails, Mist &amp; Stillness)</em></h2>
+            <p>Misty pine ridges, hidden waterfalls, and peaceful forest trails from Meghalaya and Himachal to the Western Ghats. We arrange guided jungle treks, waterfall hikes, quiet nature stays, and verified local insiders who know every safe trail.</p>
+            <div class="biome-actions">
+              <button type="button" class="btn-primary" data-quick-ai="Meghalaya Living Root Bridges &amp; Waterfalls">Plan Forest Adventure</button>
+              <button type="button" class="btn-secondary" data-go-view="locals">Talk to a Local</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="biome-breather" aria-hidden="true"></div>
+
+        <!-- 03: DESERTS & DRYLANDS -->
+        <article class="biome-chapter align-right" id="sec-paalai">
+          <div class="frosted-3d-biome biome-card" data-reveal-card>
+            <div class="biome-meta">
+              <span>Landscape 03 / 05</span>
+              <span>Deserts &amp; Drylands</span>
+            </div>
+            <h2>Deserts &amp; Open Dunes <em>(Safaris, Gliding &amp; Starlight)</em></h2>
+            <p>Golden Thar dunes, Kutch salt flats, and ancient boulder canyons. Whether you want a 4x4 desert jeep safari, paragliding over ridges, camel trails, or a quiet starlight desert camp, we put the entire adventure together for you.</p>
+            <div class="biome-actions">
+              <button type="button" class="btn-primary" data-quick-ai="Jaisalmer Desert Safari &amp; Starlight Camp">Plan Desert Adventure</button>
+              <button type="button" class="btn-secondary" data-go-view="curated">View Curated Packages</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="biome-breather" aria-hidden="true"></div>
+
+        <!-- 02: RIVERS & PLAINS -->
+        <article class="biome-chapter align-left" id="sec-marutham">
+          <div class="frosted-3d-biome biome-card" data-reveal-card>
+            <div class="biome-meta">
+              <span>Landscape 02 / 05</span>
+              <span>Rivers &amp; Lush Valleys</span>
+            </div>
+            <h2>Rivers &amp; Green Valleys <em>(Kayaking, Backwaters &amp; Heritage)</em></h2>
+            <p>Emerald rivers, backwaters, and fertile heritage towns across India. From river kayaking and lakeside camping to slow regional food trails and homestays, we craft unhurried journeys tailored to your exact dates and budget.</p>
+            <div class="biome-actions">
+              <button type="button" class="btn-primary" data-quick-ai="Kerala Backwaters &amp; River Kayaking Escape">Plan River Adventure</button>
+              <button type="button" class="btn-secondary" data-go-view="atlas">Open 3D Atlas</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="biome-breather" aria-hidden="true"></div>
+
+        <!-- 01: OCEANS & COASTLINES -->
+        <article class="biome-chapter align-center" id="sec-neithal">
+          <div class="frosted-3d-biome biome-card" data-reveal-card>
+            <div class="biome-meta">
+              <span>Landscape 01 / 05</span>
+              <span>Oceans &amp; Coastlines</span>
+            </div>
+            <h2>Oceans &amp; Islands <em>(Scuba, Surfing &amp; Coastal Escapes)</em></h2>
+            <p>Every great journey begins at sea level. Whether it's scuba diving in Andaman &amp; Lakshadweep, kitesurfing, or quiet cliffside beaches along Goa, Gokarna, and Varkala — scroll upward to explore all 5 terrains we cover for you.</p>
+            <div class="biome-actions">
+              <button type="button" class="btn-primary" id="btn-jump-summit">Jump to Summit ↑</button>
+              <button type="button" class="btn-secondary" data-go-view="discover">Back to Home</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pure 100vh Ocean Entry Stage at Bottom (Initial About Us landing: ONLY Scroll Up pill!) -->
+        <div class="ocean-entry-stage" id="ocean-entry-stage" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VIEW 6: SAVED ARCHIVE
+         ====================================================================== -->
+    <section class="view" id="view-saved">
+      <div class="view-page">
+        <div class="page-header">
+          <div>
+            <span class="eyebrow">Synced Locally &amp; Cloud Firestore</span>
+            <h1>Saved Archive</h1>
+            <p>Your bookmarked places and generated day-by-day AI itineraries, ready to reopen or adjust anytime.</p>
+          </div>
+        </div>
+        <div id="saved-content"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Custom Liquid Glass Calendar Popover -->
+  <div class="cal-popover hidden" id="cal-popover" role="dialog" aria-label="Select travel dates">
+    <div class="cal-head">
+      <button type="button" class="cal-nav-btn" id="cal-prev" aria-label="Previous Month">‹</button>
+      <strong id="cal-month-title">December 2026</strong>
+      <button type="button" class="cal-nav-btn" id="cal-next" aria-label="Next Month">›</button>
+    </div>
+    <div class="cal-presets">
+      <button type="button" class="cal-preset-btn" data-cal-days="3">3D Weekend</button>
+      <button type="button" class="cal-preset-btn" data-cal-days="4">4D Long Break</button>
+      <button type="button" class="cal-preset-btn" data-cal-days="7">7D Reset</button>
+    </div>
+    <div class="cal-weekdays">
+      <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+    </div>
+    <div class="cal-days" id="cal-days"></div>
+    <div class="cal-foot">
+      <span id="cal-range-summary">Dec 25 → Dec 28</span>
+      <button type="button" class="btn-primary" id="cal-done-btn" style="padding:6px 14px;font-size:11.5px;">Done</button>
+    </div>
+  </div>
+
+  <!-- ========== 3-TAB PROFILE SLIDE-OVER DRAWER ========== -->
+  <div class="drawer-scrim" id="profile-scrim"></div>
+  <aside class="profile-drawer" id="profile-drawer" aria-label="Profile, Plans and Settings">
+    <div class="modal-head">
+      <div>
+        <span class="eyebrow">Command Center</span>
+        <h2 id="drawer-title">Your Account</h2>
+      </div>
+      <button type="button" class="close-btn" id="btn-close-profile">✕</button>
+    </div>
+
+    <div class="seg-control" id="profile-seg" style="width:100%;justify-content:space-between;">
+      <div class="seg-pill" id="profile-seg-pill"></div>
+      <button type="button" class="seg-btn is-active" data-ptab="profile" style="flex:1;">Profile</button>
+      <button type="button" class="seg-btn" data-ptab="plans" style="flex:1;">Plans</button>
+      <button type="button" class="seg-btn" data-ptab="settings" style="flex:1;">Settings</button>
+    </div>
+
+    <div id="ptab-profile" style="display:flex;flex-direction:column;gap:14px;">
+      <div class="plan-card" id="auth-status-card">
+        <div class="plan-row">
+          <strong id="auth-user-name">Guest Explorer</strong>
+          <span id="auth-plan-badge">FREE</span>
+        </div>
+        <p id="auth-user-sub" style="margin:0;font-size:12.5px;color:var(--text-soft);">Sign in with Phone OTP OR Email to sync preferences and saved itineraries.</p>
+        <div style="display:flex;gap:8px;margin-top:6px;">
+          <button type="button" class="btn-primary" id="btn-open-auth" style="flex:1;padding:10px 14px;font-size:12.5px;">Sign In (Phone or Email)</button>
+          <button type="button" class="btn-secondary hidden" id="btn-sign-out" style="padding:10px 14px;font-size:12.5px;">Log Out</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="prof-display-name">Display Name</label>
+        <div class="name-edit-row">
+          <input type="text" id="prof-display-name" placeholder="Optional travel alias..." readonly />
+          <button type="button" class="btn-secondary" id="btn-edit-display-name" style="padding:9px 14px;font-size:12px;white-space:nowrap;">✎ Edit</button>
+        </div>
+      </div>
+
+      <div class="avatar-picker-card">
+        <div class="avatar-preview-ring" id="avatar-preview-ring">
+          <img id="avatar-preview-img" class="hidden" alt="Profile avatar" />
+          <span id="avatar-preview-initials">U</span>
+        </div>
+        <div class="avatar-picker-meta">
+          <strong>Profile Photo</strong>
+          
+        </div>
+        <label for="prof-avatar-file" class="btn-secondary avatar-upload-btn">Upload</label>
+        <input type="file" id="prof-avatar-file" accept="image/*" class="hidden" />
+      </div>
+
+      <div>
+        <small class="mono" style="font-size:10.5px;color:var(--text-muted);text-transform:uppercase;display:block;margin-bottom:7px;">Meal Preference</small>
+        <div class="chip-pick-group" id="pref-meals"></div>
+      </div>
+
+      <div>
+        <small class="mono" style="font-size:10.5px;color:var(--text-muted);text-transform:uppercase;display:block;margin-bottom:7px;">Choose Your Vibe (Hashtags)</small>
+        <div class="chip-pick-group" id="pref-vibes"></div>
+      </div>
+
+      <div>
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:7px;">
+          <small class="mono" style="font-size:10.5px;color:var(--text-muted);text-transform:uppercase;">Music Genres</small>
+          <button type="button" class="btn-secondary" id="btn-toggle-more-music" style="padding:3px 10px;font-size:11px;">+ Artists &amp; Directors</button>
+        </div>
+        <div class="chip-pick-group" id="pref-music"></div>
+        <div class="hidden" id="more-music-tray" style="margin-top:10px;padding:10px;border-radius:14px;background:var(--surface-muted);border:1px solid var(--border-strong);display:flex;flex-direction:column;gap:8px;">
+          <small class="mono" style="font-size:10px;color:var(--pink);text-transform:uppercase;">Favorite Artists &amp; Music Directors</small>
+          <input type="text" id="music-search-input" placeholder="Search artists (e.g., Ilaiyaraaja, AR Rahman, Mohit Chauhan)..." style="padding:7px 11px;border-radius:10px;border:1px solid var(--border);background:var(--surface);font-size:12px;" />
+          <div class="chip-pick-group" id="pref-music-more" style="max-height:155px;overflow-y:auto;padding-right:4px;"></div>
+        </div>
+      </div>
+
+      <div>
+        <small class="mono" style="font-size:10.5px;color:var(--text-muted);text-transform:uppercase;display:block;margin-bottom:7px;">Travel Pace</small>
+        <div class="chip-pick-group" id="pref-pace"></div>
+      </div>
+
+      <div>
+        <small class="mono" style="font-size:10.5px;color:var(--text-muted);text-transform:uppercase;display:block;margin-bottom:7px;">Stay Style</small>
+        <div class="chip-pick-group" id="pref-stay"></div>
+      </div>
+
+      <div>
+        <small class="mono" style="font-size:10.5px;color:var(--text-muted);text-transform:uppercase;display:block;margin-bottom:7px;">Travel Companion</small>
+        <div class="chip-pick-group" id="pref-companion"></div>
+      </div>
+
+      <div>
+        <small class="mono" style="font-size:10.5px;color:var(--text-muted);text-transform:uppercase;display:block;margin-bottom:7px;">Preferred Transit</small>
+        <div class="chip-pick-group" id="pref-transit"></div>
+      </div>
+
+      <button type="button" class="btn-primary" id="btn-save-prefs">Save Profile &amp; Preferences</button>
+    </div>
+
+    <div id="ptab-plans" class="hidden" style="display:flex;flex-direction:column;gap:12px;">
+      <div id="plans-list" style="display:flex;flex-direction:column;gap:12px;"></div>
+    </div>
+
+    <div id="ptab-settings" class="hidden" style="display:flex;flex-direction:column;gap:12px;">
+      <div class="setting-row">
+        <div>
+          <strong style="font-size:13.5px;display:block;">Dark Mode</strong>
+          <small style="color:var(--text-muted);">Light-first default; toggle obsidian night theme</small>
+        </div>
+        <button type="button" class="lg-switch" id="sw-dark" aria-label="Toggle Dark Mode"></button>
+      </div>
+
+      <div class="setting-row">
+        <div>
+          <strong style="font-size:13.5px;display:block;">5-Biome Nature Soundscape</strong>
+          <small style="color:var(--text-muted);">Default ON — mute anytime here or in the top bar</small>
+        </div>
+        <button type="button" class="lg-switch is-on" id="sw-sound" aria-label="Toggle Soundscape"></button>
+      </div>
+
+      <div class="setting-row" style="flex-direction:column;align-items:stretch;gap:8px;">
+        <div style="display:flex;justify-content:space-between;">
+          <strong style="font-size:13px;">Audio Volume</strong>
+          <span class="mono" id="vol-pct" style="font-size:11px;color:var(--accent);">10 / 10</span>
+        </div>
+        <input type="range" id="set-volume" min="0" max="10" step="1" value="10" />
+      </div>
+
+      <div class="setting-row">
+        <div>
+          <strong style="font-size:13.5px;display:block;">Reduced Motion</strong>
+          <small style="color:var(--text-muted);">Pauses ambient background loops &amp; springs</small>
+        </div>
+        <button type="button" class="lg-switch" id="sw-motion" aria-label="Toggle Reduced Motion"></button>
+      </div>
+
+
+
+
+      <!-- Admin Dev Mode Panel (Visible ONLY to Admin login — hidden for all normal users!) -->
+      <div class="setting-row hidden" id="dev-mode-panel" style="flex-direction:column;align-items:stretch;gap:10px;border:1.5px solid var(--pink);background:var(--pink-soft);">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <strong style="font-size:13px;color:var(--pink);">⚡ DEV MODE · ADMIN CONTROLS</strong>
+          <span class="tier-pill">OWNER</span>
+        </div>
+        <small style="color:var(--text-soft);line-height:1.45;">Safe local key storage (never committed to GitHub). Set your Firebase Web API Key or Gemini Key below:</small>
+        <div class="field">
+          <label for="dev-fb-key">Firebase Web API Key (Local Browser Only)</label>
+          <input type="password" id="dev-fb-key" placeholder="Paste restricted Firebase Web API Key..." />
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button type="button" class="btn-primary" id="btn-dev-save-fbkey" style="flex:1;padding:8px 12px;font-size:12px;">Save Key &amp; Reload</button>
+          <button type="button" class="btn-secondary" id="btn-dev-edit-alien" style="flex:1;padding:8px 12px;font-size:12px;">Edit Alien Profile</button>
+        </div>
+      </div>
+
+      <div class="setting-row" style="flex-direction:column;align-items:stretch;gap:6px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <strong style="font-size:13px;">Cloud Sync</strong>
+          <span class="tier-pill" id="fb-status-pill">SDK v13.5.1</span>
+        </div>
+        <small style="color:var(--text-muted);line-height:1.45;">Build <code class="mono">v26.2.0</code> · Project <code class="mono">unwritten-iternarary</code>.</small>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ========== MODAL: UNWRITTEN AI (Unified Chat Stream + Bump Down/Up + Plan Gating) ========== -->
+  <div class="backdrop-scrim" id="ai-modal">
+    <div class="modal-card ai-modal-wide">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow" id="ai-modal-engine-label"><svg class="uw-ai-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.8"/><path d="M7 15.5V9.5C7 8.1 8.1 7 9.5 7C10.9 7 12 8.1 12 9.5V15.5M16.5 7.5V15.5M14.5 11.5H18.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>Unwritten AI</span>
+          <h2 id="ai-modal-title">Crafting Your Itinerary</h2>
+        </div>
+        <button type="button" class="close-btn" data-close="ai-modal">✕</button>
+      </div>
+
+      <div class="ai-meta-bar">
+        <div class="tag-row" id="ai-modal-meta"></div>
+        <div class="budget-bump-wrap" title="Adjust trip budget down or up">
+          <button type="button" class="bump-btn" id="btn-ai-bump-down">Bump Down ↓</button>
+          <span class="mono" id="ai-live-budget" style="font-size:11.5px;font-weight:700;">₹18,000</span>
+          <button type="button" class="bump-btn" id="btn-ai-bump-up">Bump Up ↑</button>
+        </div>
+      </div>
+
+      <!-- Unified Scrollable AI Chat Stream: Itinerary is Message #1, Follow-ups flow seamlessly below! -->
+      <div class="ai-chat-stream" id="ai-chat-stream">
+        <div class="ai-itinerary-msg" id="ai-output"></div>
+        <div class="ai-locals-strip hidden" id="ai-matched-locals"></div>
+        <div class="ai-thread-messages" id="ai-chat-log"></div>
+      </div>
+
+      <div class="ai-quick-wrap">
+        <small class="mono" style="font-size:10px;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em;">Quick Questions</small>
+        <div class="chip-pick-group" id="ai-quick-chips">
+          <button type="button" class="pick-chip" data-ai-q="Where do locals actually eat here?">Where do locals eat?</button>
+          <button type="button" class="pick-chip" data-ai-q="What is the best time of day and sunrise spot?">Best time &amp; sunrise?</button>
+          <button type="button" class="pick-chip" data-ai-q="Suggest 2 hidden offbeat detours nearby.">Hidden detours?</button>
+          <button type="button" class="pick-chip" data-ai-q="Local transport, road conditions, and permits?">Transport &amp; permits?</button>
+          <button type="button" class="pick-chip" data-ai-q="Which quiet neighborhood is best for homestays?">Quiet homestay areas?</button>
+          <button type="button" class="pick-chip" data-ai-q="Make this itinerary slower and more relaxed.">Slower relaxed pace?</button>
+        </div>
+      </div>
+
+      <div id="ai-chat-locked" class="ai-lock-bar hidden">
+        <span>Custom AI chat is available on <strong>Pro, Premium &amp; Elite</strong> plans. Use the Quick Questions above or upgrade anytime.</span>
+        <button type="button" class="btn-primary" id="btn-ai-upgrade" style="padding:7px 14px;font-size:11.5px;white-space:nowrap;">View Plans</button>
+      </div>
+      <form id="ai-chat-form" style="display:flex;gap:8px;">
+        <input type="text" id="ai-chat-input" placeholder="Ask Unwritten AI anything about this trip..." style="flex:1;padding:11px 14px;border-radius:999px;border:1px solid var(--border-strong);background:var(--surface-muted);" />
+        <button type="submit" class="btn-primary" style="padding:10px 18px;">Ask</button>
+      </form>
+
+      <div style="display:flex;gap:10px;justify-content:flex-end;">
+        <button type="button" class="btn-secondary" id="btn-ai-copy">Copy Plan</button>
+        <button type="button" class="btn-primary zw-swipe-archive" id="btn-ai-save" title="Swipe right or click to archive itinerary"><span class="zw-swipe-knob">→</span><span class="zw-swipe-text">Swipe / Tap to Archive</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== MODAL: MORE HOLIDAYS ========== -->
+  <div class="backdrop-scrim" id="holidays-modal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow">Extended Calendar</span>
+          <h2>Full-Year Holidays (National, Regional &amp; Local)</h2>
+        </div>
+        <button type="button" class="close-btn" data-close="holidays-modal">✕</button>
+      </div>
+      <div class="cards-grid" id="more-holidays-grid" style="grid-template-columns:1fr 1fr;"></div>
+    </div>
+  </div>
+
+  <!-- ========== MODAL: TRAVELER SINGLE-OTP LOGIN ========== -->
+  <div class="backdrop-scrim" id="auth-modal">
+    <div class="modal-card" style="width:min(460px,100%);">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow">Single-OTP Sign-In</span>
+          <h2>Traveler Account</h2>
+        </div>
+        <button type="button" class="close-btn" data-close="auth-modal">✕</button>
+      </div>
+      <p style="margin:0;font-size:13px;color:var(--text-soft);">Sign in instantly with <strong>Google</strong>, or use <strong>Phone OTP</strong> / <strong>Email</strong>.</p>
+      <button type="button" class="google-signin-btn" id="btn-google-signin">
+        <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+        <span>Continue with Google</span>
+      </button>
+      <div class="auth-divider">or continue with</div>
+      <div class="seg-control" id="auth-method-seg">
+        <div class="seg-pill" id="auth-method-pill"></div>
+        <button type="button" class="seg-btn is-active" data-amethod="email">Email (Recommended)</button>
+        <button type="button" class="seg-btn" data-amethod="phone">Phone OTP</button>
+      </div>
+
+      <div id="auth-phone-pane" class="hidden" style="display:flex;flex-direction:column;gap:12px;">
+        <div class="field">
+          <label for="auth-phone-input">Mobile Number (+91 / +977)</label>
+          <input type="tel" id="auth-phone-input" placeholder="+91 9876543210" />
+        </div>
+        <button type="button" class="btn-secondary" id="btn-send-phone-otp">Send Phone OTP</button>
+        <div class="field hidden" id="auth-phone-otp-wrap">
+          <label for="auth-phone-otp">Enter 6-Digit OTP</label>
+          <input type="text" id="auth-phone-otp" maxlength="6" placeholder="123456" />
+          <button type="button" class="btn-primary" id="btn-verify-phone-otp" style="width:100%;margin-top:8px;">Verify &amp; Sign In</button>
+        </div>
+      </div>
+
+      <div id="auth-email-pane" style="display:flex;flex-direction:column;gap:12px;">
+        <div style="display:flex;gap:6px;">
+          <button type="button" class="pick-chip is-selected" id="btn-email-mode-signin" style="flex:1;text-align:center;">Sign In</button>
+          <button type="button" class="pick-chip" id="btn-email-mode-signup" style="flex:1;text-align:center;">Sign Up (First Time)</button>
+        </div>
+        <div class="field hidden" id="auth-signup-name-wrap">
+          <label for="auth-signup-name">Your Name</label>
+          <input type="text" id="auth-signup-name" placeholder="e.g., Vignesh" />
+        </div>
+        <div class="field">
+          <label for="auth-email-input">Email Address</label>
+          <input type="email" id="auth-email-input" placeholder="you@example.com" />
+        </div>
+        <div class="field">
+          <label for="auth-pass-input" id="auth-pass-label">Password</label>
+          <input type="password" id="auth-pass-input" placeholder="Enter your password" />
+        </div>
+        <div class="field hidden" id="auth-pass-confirm-wrap">
+          <label for="auth-pass-confirm">Confirm Password</label>
+          <input type="password" id="auth-pass-confirm" placeholder="Re-enter password" />
+        </div>
+        <button type="button" class="btn-primary" id="btn-email-submit">Sign In with Password</button>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+          <button type="button" id="btn-forgot-password" style="border:0;background:transparent;color:var(--pink);font-size:12px;font-weight:600;padding:0;text-decoration:underline;">Forgot Password? Send Reset Email</button>
+          <small style="font-size:11px;color:var(--text-muted);" id="auth-email-hint">One-time verification on Sign Up · Free Password Sign-In after</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== MODAL: LOCAL INSIDER DUAL-OTP ONBOARDING ========== -->
+  <div class="backdrop-scrim" id="local-reg-modal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow">Strict Dual Verification</span>
+          <h2>Register as a Local Insider</h2>
+        </div>
+        <button type="button" class="close-btn" data-close="local-reg-modal">✕</button>
+      </div>
+      <p style="margin:0;font-size:13px;color:var(--text-soft);">Sign in and verify <strong>both Phone OTP and Email OTP</strong> to join. Only genuine signed-in members are listed. Exclusive <strong>UI Star Verified</strong> badges are granted by Admin review.</p>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+        <div class="field"><label for="loc-name">Display Name / Alias</label><input type="text" id="loc-name" placeholder="e.g., Arjun from Nilgiris" /></div>
+        <div class="field"><label for="loc-city">Home Town / City</label><input type="text" id="loc-city" placeholder="e.g., Darjeeling / Coonoor" /></div>
+      </div>
+      <div class="field">
+        <label for="loc-state">State / Country (India &amp; Nepal)</label>
+        <select id="loc-state">
+          <option value="">Select State / UT / Country...</option>
+          <optgroup label="Neighbor Country"><option value="Nepal">Nepal</option></optgroup>
+          <optgroup label="Indian States">
+            <option value="Andhra Pradesh">Andhra Pradesh</option><option value="Arunachal Pradesh">Arunachal Pradesh</option>
+            <option value="Assam">Assam</option><option value="Bihar">Bihar</option><option value="Chhattisgarh">Chhattisgarh</option>
+            <option value="Goa">Goa</option><option value="Gujarat">Gujarat</option><option value="Haryana">Haryana</option>
+            <option value="Himachal Pradesh">Himachal Pradesh</option><option value="Jharkhand">Jharkhand</option>
+            <option value="Karnataka">Karnataka</option><option value="Kerala">Kerala</option><option value="Madhya Pradesh">Madhya Pradesh</option>
+            <option value="Maharashtra">Maharashtra</option><option value="Manipur">Manipur</option><option value="Meghalaya">Meghalaya</option>
+            <option value="Mizoram">Mizoram</option><option value="Nagaland">Nagaland</option><option value="Odisha">Odisha</option>
+            <option value="Punjab">Punjab</option><option value="Rajasthan">Rajasthan</option><option value="Sikkim">Sikkim</option>
+            <option value="Tamil Nadu">Tamil Nadu</option><option value="Telangana">Telangana</option><option value="Tripura">Tripura</option>
+            <option value="Uttar Pradesh">Uttar Pradesh</option><option value="Uttarakhand">Uttarakhand</option><option value="West Bengal">West Bengal</option>
+          </optgroup>
+          <optgroup label="Union Territories">
+            <option value="Andaman & Nicobar">Andaman &amp; Nicobar</option><option value="Chandigarh">Chandigarh</option>
+            <option value="Dadra & Nagar Haveli and Daman & Diu">Dadra &amp; Nagar Haveli and Daman &amp; Diu</option>
+            <option value="Delhi (NCT)">Delhi (NCT)</option><option value="Jammu & Kashmir">Jammu &amp; Kashmir</option>
+            <option value="Ladakh">Ladakh</option><option value="Lakshadweep">Lakshadweep</option><option value="Puducherry">Puducherry</option>
+          </optgroup>
+        </select>
+      </div>
+
+      <div class="lang-dropdown">
+        <small class="mono" style="font-size:10.5px;color:var(--text-muted);text-transform:uppercase;display:block;margin-bottom:6px;">Languages Spoken (All Indian Official &amp; Regional Languages)</small>
+        <button type="button" class="lang-dropdown-btn" id="btn-toggle-lang-dd">
+          <span id="lang-dd-summary">Tamil, English (2 selected)</span>
+          <span>▾</span>
+        </button>
+        <div class="lang-dropdown-menu hidden" id="lang-dd-menu">
+          <input type="text" id="lang-search-input" placeholder="Search 55+ languages (e.g., Tamil, Badaga, Irula, Tulu, Nepali, Kashmiri, Khasi)..." style="padding:8px 12px;border-radius:10px;border:1px solid var(--border-strong);background:var(--surface-muted);font-size:12.5px;" />
+          <div class="lang-options-scroll" id="loc-langs"></div>
+        </div>
+        <div class="tag-row" id="loc-langs-selected" style="margin-top:8px;"></div>
+      </div>
+
+      <div>
+        <small class="mono" style="font-size:10.5px;color:var(--text-muted);text-transform:uppercase;display:block;margin-bottom:7px;">Field of Expertise (Pick all that apply)</small>
+        <div class="chip-pick-group" id="loc-expertise"></div>
+      </div>
+
+      <div class="field">
+        <label for="loc-bio">How can you help travelers? (Minimum 100 characters)</label>
+        <textarea id="loc-bio" rows="3" placeholder="Tell travelers about your neighborhood, hidden food spots, quiet mountain roads, permit guidance, best seasons, or local transport tips..."></textarea>
+        <div class="char-counter" id="loc-bio-counter">
+          <span>Minimum 100 characters required</span>
+          <span id="loc-bio-count">0 / 100</span>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+        <div class="field">
+          <label for="loc-phone">Phone Number <span id="loc-phone-badge" style="color:var(--accent);"></span></label>
+          <input type="tel" id="loc-phone" placeholder="+91 9876543210" />
+          <div style="display:flex;gap:6px;margin-top:6px;">
+            <button type="button" class="btn-secondary" id="btn-loc-send-phone" style="flex:1;padding:7px;font-size:11.5px;">Send OTP</button>
+            <input type="text" id="loc-phone-code" maxlength="6" placeholder="Code" style="width:74px;padding:6px 8px;" />
+            <button type="button" class="btn-secondary" id="btn-loc-verify-phone" style="padding:7px 10px;font-size:11.5px;">Verify</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="loc-email">Email ID <span id="loc-email-badge" style="color:var(--accent);"></span></label>
+          <input type="email" id="loc-email" placeholder="insider@domain.com" />
+          <div style="display:flex;gap:6px;margin-top:6px;">
+            <button type="button" class="btn-secondary" id="btn-loc-send-email" style="flex:1;padding:7px;font-size:11.5px;">Send OTP</button>
+            <input type="text" id="loc-email-code" maxlength="6" placeholder="Code" style="width:74px;padding:6px 8px;" />
+            <button type="button" class="btn-secondary" id="btn-loc-verify-email" style="padding:7px 10px;font-size:11.5px;">Verify</button>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="btn-primary" id="btn-loc-submit">Publish Verified Local Profile</button>
+    </div>
+  </div>
+
+  <!-- ========== MODAL: IN-APP VoIP VOICE CALL ========== -->
+  <div class="backdrop-scrim" id="voip-modal">
+    <div class="modal-card call-box">
+      <div class="voip-ring" id="voip-avatar">L</div>
+      <div>
+        <h2 id="voip-name" style="margin:0;">Local Insider</h2>
+        <p id="voip-status" class="mono" style="margin:6px 0 0;font-size:12px;color:var(--accent);">Connecting via In-App VoIP…</p>
+      </div>
+      <div style="font-family:var(--font-mono);font-size:20px;font-weight:700;" id="voip-timer">00:00</div>
+      <div style="display:flex;gap:12px;">
+        <button type="button" class="btn-secondary" id="btn-voip-mute">Mute</button>
+        <button type="button" class="btn-secondary" id="btn-voip-spk">Speaker</button>
+        <button type="button" class="btn-primary" id="btn-voip-end" style="background:#dc2626;">End Call</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== MODAL: IN-APP DIRECT CHAT ========== -->
+  <div class="backdrop-scrim" id="chat-modal">
+    <div class="modal-card" style="width:min(480px,100%);">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow">In-App Private Chat</span>
+          <h2 id="chat-target-name">Local Insider</h2>
+        </div>
+        <button type="button" class="close-btn" data-close="chat-modal">✕</button>
+      </div>
+      <div class="chat-log" id="local-chat-log" style="min-height:220px;background:var(--surface-muted);padding:12px;border-radius:16px;"></div>
+      <form id="local-chat-form" style="display:flex;gap:8px;">
+        <input type="text" id="local-chat-input" placeholder="Type a message..." style="flex:1;padding:11px 14px;border-radius:999px;border:1px solid var(--border-strong);background:var(--surface-muted);" />
+        <button type="submit" class="btn-primary" style="padding:10px 18px;">Send</button>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- ========== MODAL: SCHEDULE CALL WITH LOCAL (Zerowing "Set a reminder" Style) ========== -->
+  <div class="backdrop-scrim" id="schedule-call-modal">
+    <div class="modal-card" style="width:min(440px,100%);">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow">Book a Local Call</span>
+          <h2 id="sched-local-name">Schedule Call</h2>
+        </div>
+        <button type="button" class="close-btn" data-close="schedule-call-modal">✕</button>
+      </div>
+      <p style="margin:0;font-size:13px;color:var(--text-soft);">Pick a convenient window and we'll notify both you and the Local Insider inside the app.</p>
+      <div class="zw-reminder-list" id="sched-quick-slots">
+        <button type="button" class="zw-rem-row is-selected" data-slot="Today · 7:30 PM IST">
+          <span><strong>Today Evening</strong><small>7:30 PM IST</small></span>
+          <span class="zw-rem-tag">Fastest</span>
+        </button>
+        <button type="button" class="zw-rem-row" data-slot="Tomorrow · 10:00 AM IST">
+          <span><strong>Tomorrow Morning</strong><small>10:00 AM IST</small></span>
+          <span class="zw-rem-tag">Popular</span>
+        </button>
+        <button type="button" class="zw-rem-row" data-slot="This Weekend · 5:00 PM IST">
+          <span><strong>This Weekend</strong><small>Sat 5:00 PM IST</small></span>
+          <span class="zw-rem-tag">Relaxed</span>
+        </button>
+      </div>
+      <div class="field">
+        <label for="sched-custom-time">Or Pick Custom Date &amp; Time</label>
+        <input type="text" id="sched-custom-time" placeholder="e.g., Dec 28 at 6:00 PM IST" />
+      </div>
+      <button type="button" class="btn-primary" id="btn-confirm-schedule">Confirm Call Reminder</button>
+    </div>
+  </div>
+
+
+  
+  <!-- ========== MODAL: RATE A LOCAL INSIDER ========== -->
+  <div class="backdrop-scrim" id="rate-local-modal">
+    <div class="modal-card" style="width:min(420px,100%);">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow">Traveler Feedback</span>
+          <h2 id="rate-local-title">Rate Local Insider</h2>
+        </div>
+        <button type="button" class="close-btn" data-close="rate-local-modal">✕</button>
+      </div>
+      <p style="margin:0;font-size:13px;color:var(--text-soft);">How helpful was this Local Insider? Your rating helps other travelers choose the right guide.</p>
+      <div class="rate-picker" id="rate-star-picker">
+        <button type="button" class="rate-star-btn is-lit" data-star="1">★</button>
+        <button type="button" class="rate-star-btn is-lit" data-star="2">★</button>
+        <button type="button" class="rate-star-btn is-lit" data-star="3">★</button>
+        <button type="button" class="rate-star-btn is-lit" data-star="4">★</button>
+        <button type="button" class="rate-star-btn is-lit" data-star="5">★</button>
+      </div>
+      <div class="field">
+        <label for="rate-review-note">Short Review (Optional)</label>
+        <textarea id="rate-review-note" rows="2" placeholder="e.g., Super helpful with hidden homestays and road conditions!"></textarea>
+      </div>
+      <button type="button" class="btn-primary" id="btn-submit-rating">Submit Rating</button>
+    </div>
+  </div>
+
+  <!-- ========== MODAL: ADMIN EDIT LOCAL PROFILE (ALIEN) ========== -->
+  <div class="backdrop-scrim" id="edit-local-modal">
+    <div class="modal-card" style="width:min(480px,100%);">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow">Dev Mode · Owner Profile</span>
+          <h2>Edit Alien's Local Profile</h2>
+        </div>
+        <button type="button" class="close-btn" data-close="edit-local-modal">✕</button>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+        <div class="field"><label for="edit-loc-name">Display Name</label><input type="text" id="edit-loc-name" /></div>
+        <div class="field"><label for="edit-loc-city">City</label><input type="text" id="edit-loc-city" /></div>
+      </div>
+      <div class="field"><label for="edit-loc-langs">Languages (comma separated)</label><input type="text" id="edit-loc-langs" /></div>
+      <div class="field"><label for="edit-loc-exp">Expertise (comma separated)</label><input type="text" id="edit-loc-exp" /></div>
+      <div class="field"><label for="edit-loc-bio">Bio</label><textarea id="edit-loc-bio" rows="4"></textarea></div>
+      <button type="button" class="btn-primary" id="btn-save-edit-local">Save Changes</button>
+    </div>
+  </div>
+
+  <!-- Toast Stack & Invisible reCAPTCHA -->
+  <div class="toast-wrap" id="toast-wrap"></div>
+  <div id="recaptcha-container"></div>
+  <script type="module" src="./app.js?v=26.2.0"></script>
+</body>
+</html>

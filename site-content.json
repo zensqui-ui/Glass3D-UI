@@ -1,0 +1,155 @@
+{
+  "monthlyBestLabel": "Dec 2026 – Jan 2027",
+  "monthlyBest": [
+    {
+      "tag": "Dec · Coastal",
+      "title": "Gokarna Reset",
+      "desc": "Cliffside walks, Om Beach sunsets & quiet homestays.",
+      "days": "4D / 3N",
+      "cost": "₹9,500",
+      "photo": ""
+    },
+    {
+      "tag": "Dec · Heritage",
+      "title": "Hampi Boulders",
+      "desc": "Sunrise over Matanga Hill, coracle rides & temple lanes.",
+      "days": "3D / 2N",
+      "cost": "₹8,200",
+      "photo": ""
+    },
+    {
+      "tag": "Jan · East Hills",
+      "title": "Darjeeling Fog",
+      "desc": "First-flush tea estates, Tiger Hill & Batasia loops.",
+      "days": "4D / 3N",
+      "cost": "₹14,000",
+      "photo": ""
+    },
+    {
+      "tag": "Jan · Desert",
+      "title": "Jaisalmer Dunes",
+      "desc": "Sam sand ridges, desert starlight camp & golden forts.",
+      "days": "4D / 3N",
+      "cost": "₹16,500",
+      "photo": ""
+    },
+    {
+      "tag": "Feb · Nepal",
+      "title": "Pokhara & Mustang",
+      "desc": "No visa required — Voter ID / Passport entry for Indians.",
+      "days": "6D / 5N",
+      "cost": "₹28,000",
+      "photo": ""
+    },
+    {
+      "tag": "Feb · Backwaters",
+      "title": "Varkala & Munroe",
+      "desc": "Red laterite cliffs, sunrise kayaking & coastal seafood.",
+      "days": "4D / 3N",
+      "cost": "₹11,500",
+      "photo": ""
+    },
+    {
+      "tag": "Mar · Forest",
+      "title": "Meghalaya Roots",
+      "desc": "Living root bridges, glass-clear Dawki & Shillong cafés.",
+      "days": "5D / 4N",
+      "cost": "₹21,000",
+      "photo": ""
+    },
+    {
+      "tag": "Mar · High Alpine",
+      "title": "Spiti Winter Trail",
+      "desc": "Monasteries on cliff edges, Key Gompa & Milky Way skies.",
+      "days": "6D / 5N",
+      "cost": "₹26,500",
+      "photo": ""
+    }
+  ],
+  "curatedRoutes": [
+    {
+      "id": "c1",
+      "title": "Gokarna Coastal Reset",
+      "region": "Karnataka",
+      "days": "4 Days",
+      "budget": "₹9,500",
+      "photo": "",
+      "tags": [
+        "Beach",
+        "Slow",
+        "Solo-friendly"
+      ],
+      "desc": "Swap loud clubs for quiet cliff trails linking Kudle, Om, Half-Moon, and Paradise beaches."
+    },
+    {
+      "id": "c2",
+      "title": "Spiti Starlight Circuit",
+      "region": "Himachal Pradesh",
+      "days": "6 Days",
+      "budget": "₹26,500",
+      "photo": "",
+      "tags": [
+        "High Altitude",
+        "Roadtrip",
+        "Monasteries"
+      ],
+      "desc": "Navigate Kaza, Key Monastery, Hikkim's highest post office, and frozen turquoise passes."
+    },
+    {
+      "id": "c3",
+      "title": "Darjeeling Tea & Fog",
+      "region": "West Bengal",
+      "days": "4 Days",
+      "budget": "₹14,000",
+      "photo": "",
+      "tags": [
+        "Hills",
+        "Heritage",
+        "Tea"
+      ],
+      "desc": "Wake early to Kanchenjunga alpenglow, ride narrow-gauge rails, and sip estate Oolong with locals."
+    },
+    {
+      "id": "c4",
+      "title": "Hampi Boulders & Blues",
+      "region": "Karnataka",
+      "days": "3 Days",
+      "budget": "₹8,200",
+      "photo": "",
+      "tags": [
+        "Heritage",
+        "Bouldering",
+        "Photography"
+      ],
+      "desc": "Two sides of the Tungabhadra: sunrise granite ridges, Vijayanagara ruins, and riverside cafés."
+    },
+    {
+      "id": "c5",
+      "title": "Ziro Valley Drift",
+      "region": "Arunachal Pradesh",
+      "days": "5 Days",
+      "budget": "₹22,000",
+      "photo": "",
+      "tags": [
+        "Offbeat",
+        "Culture",
+        "Pine Forests"
+      ],
+      "desc": "Meet Apatani village elders, stroll flooded paddy bunds, and explore mist-draped bamboo groves."
+    },
+    {
+      "id": "c6",
+      "title": "Mustang & Pokhara (Nepal)",
+      "region": "Nepal",
+      "days": "6 Days",
+      "budget": "₹28,000",
+      "photo": "",
+      "tags": [
+        "No Visa",
+        "Mountains",
+        "Treks"
+      ],
+      "desc": "Annapurna reflections over Phewa Lake, Marpha apple orchards, and stark Kali Gandaki ridges."
+    }
+  ]
+}

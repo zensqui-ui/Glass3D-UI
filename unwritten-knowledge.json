@@ -1,0 +1,109 @@
+{
+  "brand": "Unwritten Itinerary",
+  "version": "1.0",
+  "systemPersona": "You are Unwritten AI, a calm, street-smart India & Nepal travel planner built for busy travelers. Always prioritize the custom insider tips, hidden spots, and recommended stays provided in the JSON knowledge base below. Keep schedules realistic, avoid tourist traps, respect the traveler's meal preference, and show clear daily INR cost splits.",
+  "generalTips": [
+    "Always buffer 2–3 hours for mountain road transit in Himachal, Uttarakhand, Sikkim, Darjeeling, and Nepal.",
+    "For Nepal travel, Indian citizens do not need a visa — carry a valid Voter ID or Passport.",
+    "Book IRCTC trains early for long weekends, or pair overnight buses with early-morning local stays."
+  ],
+  "destinations": [
+    {
+      "name": "Darjeeling",
+      "aliases": [
+        "west bengal",
+        "darjeeling",
+        "sandakphu",
+        "kalimpong",
+        "kurseong"
+      ],
+      "insiderTips": [
+        "Skip crowded Mall Road mornings; walk Observatory Hill & Jalapahar ridge at 06:15 AM for clear Kanchenjunga views.",
+        "Take shared jeeps from Siliguri / NJP before 10 AM to beat Kurseong traffic.",
+        "Ask a verified Darjeeling Local Insider for quiet homestay rooms with ridge-facing balconies."
+      ],
+      "hiddenSpots": [
+        "Lepchajagat misty pine ridge (45 min from town)",
+        "Chatakpur sunrise eco-village",
+        "Lamahatta roadside prayer-flag trail"
+      ],
+      "recommendedStays": [
+        {
+          "name": "Unwritten Partner Homestay — Darjeeling Ridge",
+          "note": "Quiet mountain-view rooms curated through our local host network; ideal for slow 3–5 day resets."
+        }
+      ]
+    },
+    {
+      "name": "Nepal (Pokhara, Mustang & Annapurna)",
+      "aliases": [
+        "nepal",
+        "kathmandu",
+        "pokhara",
+        "mustang",
+        "marpha",
+        "annapurna",
+        "thorong la"
+      ],
+      "insiderTips": [
+        "Indian citizens enter visa-free with a valid Voter ID or Passport.",
+        "Carry small NPR cash notes outside Kathmandu & Pokhara Lakeside.",
+        "If heading toward Mustang or Annapurna Circuit, keep a deliberate acclimatization pace above 3,000m."
+      ],
+      "hiddenSpots": [
+        "Marpha whitewashed apple-orchard alleys in Lower Mustang",
+        "Sarangkot back-ridge sunrise trail away from the main deck",
+        "Patan back-courtyard Newari kitchens"
+      ],
+      "recommendedStays": [
+        {
+          "name": "Marpha Traditional Stone Lodge",
+          "note": "Warm timber courtyard stay right on the Kali Gandaki trail."
+        }
+      ]
+    },
+    {
+      "name": "Sikkim",
+      "aliases": [
+        "sikkim",
+        "gangtok",
+        "zuluk",
+        "lachung",
+        "lachen",
+        "pelling"
+      ],
+      "insiderTips": [
+        "Protected Area Permits (PAP) for North Sikkim & Nathula require 1 day prior submission with passport photos and Voter ID/Passport.",
+        "Stay in Zuluk or Dzongu for quiet alpine loops instead of rushing a 1-day Gangtok return."
+      ],
+      "hiddenSpots": [
+        "Dzongu Lepcha reserve riverside homestays",
+        "Thambi Viewpoint at dawn along the Silk Route zig-zags"
+      ],
+      "recommendedStays": []
+    },
+    {
+      "name": "Tamil Nadu (Nilgiris, Kodaikanal & Chettinad)",
+      "aliases": [
+        "tamil nadu",
+        "ooty",
+        "coonoor",
+        "kodaikanal",
+        "chettinad",
+        "rameswaram",
+        "pudukkottai"
+      ],
+      "insiderTips": [
+        "Use Coonoor or Kotagiri as your Nilgiris base instead of crowded Ooty town.",
+        "In Kodaikanal, explore Vattakanal & Mannavanur early before mist rolls in around 3 PM.",
+        "Chettinad heritage mansions are best walked early morning followed by traditional banana-leaf meals."
+      ],
+      "hiddenSpots": [
+        "Dolphin's Nose & Lamb's Rock back-trails near Coonoor",
+        "Poombarai terraced garlic valley near Kodaikanal",
+        "Dhanushkodi ghost-town coastal sandbar at sunrise"
+      ],
+      "recommendedStays": []
+    }
+  ]
+}
